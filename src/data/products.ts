@@ -1,0 +1,283 @@
+import type { Product } from '../types'
+
+export const products: Product[] = [
+  {
+    id: '1',
+    name: 'Oversized Linen Shirt',
+    slug: 'oversized-linen-shirt',
+    price: 89,
+    originalPrice: 110,
+    category: 'men',
+    description: 'Relaxed-fit linen shirt with a soft washed finish. Perfect for warm days and layered looks.',
+    details: ['100% European linen', 'Relaxed oversized fit', 'Mother-of-pearl buttons', 'Machine wash cold'],
+    sizes: ['S', 'M', 'L', 'XL'],
+    colors: [
+      { name: 'Natural', hex: '#e8dcc8' },
+      { name: 'Slate', hex: '#5c6370' },
+    ],
+    images: [
+      'https://images.unsplash.com/photo-1596755094514-f87e34085b00?w=800&q=80',
+      'https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=800&q=80',
+    ],
+    tags: ['bestseller', 'summer'],
+    featured: true,
+    newArrival: true,
+    rating: 4.8,
+    reviewCount: 124,
+  },
+  {
+    id: '2',
+    name: 'Classic Wool Blazer',
+    slug: 'classic-wool-blazer',
+    price: 249,
+    category: 'women',
+    description: 'Tailored single-breasted blazer in premium Italian wool. A timeless wardrobe staple.',
+    details: ['Italian wool blend', 'Slim tailored fit', 'Fully lined', 'Dry clean only'],
+    sizes: ['XS', 'S', 'M', 'L'],
+    colors: [
+      { name: 'Charcoal', hex: '#3d3d3d' },
+      { name: 'Camel', hex: '#c19a6b' },
+    ],
+    images: [
+      'https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=800&q=80',
+      'https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=800&q=80',
+    ],
+    tags: ['formal', 'essentials'],
+    featured: true,
+    rating: 4.9,
+    reviewCount: 89,
+  },
+  {
+    id: '3',
+    name: 'Essential Cotton Tee',
+    slug: 'essential-cotton-tee',
+    price: 38,
+    category: 'men',
+    description: 'Heavyweight organic cotton tee with a boxy fit. The foundation of every great outfit.',
+    details: ['100% organic cotton', '220gsm heavyweight', 'Ribbed crew neck', 'Pre-shrunk'],
+    sizes: ['S', 'M', 'L', 'XL', 'XXL'],
+    colors: [
+      { name: 'White', hex: '#f5f5f0' },
+      { name: 'Black', hex: '#1a1a1a' },
+      { name: 'Forest', hex: '#2d4a3e' },
+    ],
+    images: [
+      'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=800&q=80',
+      'https://images.unsplash.com/photo-1583743814966-6d5a4a4b4a8e?w=800&q=80',
+    ],
+    tags: ['basics', 'essentials'],
+    newArrival: true,
+    rating: 4.7,
+    reviewCount: 312,
+  },
+  {
+    id: '4',
+    name: 'High-Rise Wide Leg Trousers',
+    slug: 'high-rise-wide-leg-trousers',
+    price: 128,
+    category: 'women',
+    description: 'Flowing wide-leg trousers with a high waist and pressed crease. Effortlessly polished.',
+    details: ['Viscose blend', 'High-rise waist', 'Side zip closure', 'Machine wash gentle'],
+    sizes: ['XS', 'S', 'M', 'L', 'XL'],
+    colors: [
+      { name: 'Black', hex: '#1a1a1a' },
+      { name: 'Cream', hex: '#f0ebe3' },
+    ],
+    images: [
+      'https://images.unsplash.com/photo-1594633312681-425a7b956cc9?w=800&q=80',
+      'https://images.unsplash.com/photo-1509631179647-0177331693ae?w=800&q=80',
+    ],
+    tags: ['workwear', 'bestseller'],
+    featured: true,
+    rating: 4.6,
+    reviewCount: 156,
+  },
+  {
+    id: '5',
+    name: 'Merino Crew Sweater',
+    slug: 'merino-crew-sweater',
+    price: 145,
+    category: 'men',
+    description: 'Fine-gauge merino wool sweater with a classic crew neck. Lightweight warmth for every season.',
+    details: ['100% merino wool', 'Regular fit', 'Ribbed cuffs and hem', 'Hand wash recommended'],
+    sizes: ['S', 'M', 'L', 'XL'],
+    colors: [
+      { name: 'Heather Grey', hex: '#9ca3af' },
+      { name: 'Navy', hex: '#1e3a5f' },
+      { name: 'Burgundy', hex: '#722f37' },
+    ],
+    images: [
+      'https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?w=800&q=80',
+      'https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=800&q=80',
+    ],
+    tags: ['knitwear', 'winter'],
+    rating: 4.8,
+    reviewCount: 203,
+  },
+  {
+    id: '6',
+    name: 'Silk Slip Dress',
+    slug: 'silk-slip-dress',
+    price: 198,
+    originalPrice: 245,
+    category: 'women',
+    description: 'Minimalist silk slip dress with adjustable straps. Dress it up or down with ease.',
+    details: ['100% mulberry silk', 'Bias cut', 'Adjustable straps', 'Dry clean only'],
+    sizes: ['XS', 'S', 'M', 'L'],
+    colors: [
+      { name: 'Champagne', hex: '#d4c4a8' },
+      { name: 'Midnight', hex: '#1a1a2e' },
+    ],
+    images: [
+      'https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=800&q=80',
+      'https://images.unsplash.com/photo-1566174053879-31528523f8ae?w=800&q=80',
+    ],
+    tags: ['evening', 'bestseller'],
+    newArrival: true,
+    rating: 4.9,
+    reviewCount: 67,
+  },
+  {
+    id: '7',
+    name: 'Slim Fit Denim Jeans',
+    slug: 'slim-fit-denim-jeans',
+    price: 118,
+    category: 'men',
+    description: 'Japanese selvedge denim with a modern slim fit. Gets better with every wear.',
+    details: ['14oz Japanese selvedge denim', 'Slim straight fit', '5-pocket styling', 'Raw indigo wash'],
+    sizes: ['28', '30', '32', '34', '36'],
+    colors: [{ name: 'Indigo', hex: '#1e3a5f' }],
+    images: [
+      'https://images.unsplash.com/photo-1542272604-787c3835535d?w=800&q=80',
+      'https://images.unsplash.com/photo-1604176354204-9268737828aa?w=800&q=80',
+    ],
+    tags: ['denim', 'essentials'],
+    rating: 4.7,
+    reviewCount: 278,
+  },
+  {
+    id: '8',
+    name: 'Quilted Puffer Jacket',
+    slug: 'quilted-puffer-jacket',
+    price: 275,
+    category: 'women',
+    description: 'Lightweight recycled puffer with a cropped silhouette. Warmth without the bulk.',
+    details: ['Recycled polyester shell', '700-fill down alternative', 'Cropped length', 'Packable design'],
+    sizes: ['XS', 'S', 'M', 'L'],
+    colors: [
+      { name: 'Black', hex: '#1a1a1a' },
+      { name: 'Olive', hex: '#4a5d4a' },
+    ],
+    images: [
+      'https://images.unsplash.com/photo-1548624319-9c47c8a1c0c0?w=800&q=80',
+      'https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=800&q=80',
+    ],
+    tags: ['outerwear', 'winter'],
+    featured: true,
+    rating: 4.8,
+    reviewCount: 94,
+  },
+  {
+    id: '9',
+    name: 'Leather Crossbody Bag',
+    slug: 'leather-crossbody-bag',
+    price: 165,
+    category: 'accessories',
+    description: 'Minimal crossbody in full-grain leather. Compact enough for daily essentials.',
+    details: ['Full-grain leather', 'Adjustable strap', 'Interior zip pocket', 'Magnetic flap closure'],
+    sizes: ['One Size'],
+    colors: [
+      { name: 'Tan', hex: '#c19a6b' },
+      { name: 'Black', hex: '#1a1a1a' },
+    ],
+    images: [
+      'https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=800&q=80',
+      'https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=800&q=80',
+    ],
+    tags: ['accessories', 'bestseller'],
+    rating: 4.9,
+    reviewCount: 145,
+  },
+  {
+    id: '10',
+    name: 'Cashmere Scarf',
+    slug: 'cashmere-scarf',
+    price: 95,
+    category: 'accessories',
+    description: 'Ultra-soft cashmere scarf in a generous size. The perfect finishing touch.',
+    details: ['100% Grade A cashmere', 'Fringed edges', '200 x 70 cm', 'Hand wash cold'],
+    sizes: ['One Size'],
+    colors: [
+      { name: 'Camel', hex: '#c19a6b' },
+      { name: 'Grey', hex: '#9ca3af' },
+      { name: 'Navy', hex: '#1e3a5f' },
+    ],
+    images: [
+      'https://images.unsplash.com/photo-1520903920243-00d744a2eeaf?w=800&q=80',
+      'https://images.unsplash.com/photo-1601924994987-69e26d50dc26?w=800&q=80',
+    ],
+    tags: ['accessories', 'gifts'],
+    newArrival: true,
+    rating: 4.8,
+    reviewCount: 88,
+  },
+  {
+    id: '11',
+    name: 'Relaxed Chino Pants',
+    slug: 'relaxed-chino-pants',
+    price: 98,
+    category: 'men',
+    description: 'Classic chinos with a relaxed taper. Versatile enough for office or weekend.',
+    details: ['Stretch cotton twill', 'Relaxed taper fit', 'Belt loops', 'Machine wash'],
+    sizes: ['28', '30', '32', '34', '36', '38'],
+    colors: [
+      { name: 'Khaki', hex: '#c3b091' },
+      { name: 'Navy', hex: '#1e3a5f' },
+      { name: 'Olive', hex: '#4a5d4a' },
+    ],
+    images: [
+      'https://images.unsplash.com/photo-1473966968600-fa801b869a7a?w=800&q=80',
+      'https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?w=800&q=80',
+    ],
+    tags: ['workwear', 'essentials'],
+    rating: 4.6,
+    reviewCount: 167,
+  },
+  {
+    id: '12',
+    name: 'Ribbed Knit Midi Skirt',
+    slug: 'ribbed-knit-midi-skirt',
+    price: 78,
+    category: 'women',
+    description: 'Soft ribbed knit skirt with an elastic waist. Comfortable elegance for any occasion.',
+    details: ['Cotton blend knit', 'Midi length', 'Elastic waistband', 'Machine wash cold'],
+    sizes: ['XS', 'S', 'M', 'L'],
+    colors: [
+      { name: 'Black', hex: '#1a1a1a' },
+      { name: 'Rust', hex: '#a0522d' },
+    ],
+    images: [
+      'https://images.unsplash.com/photo-1551488831-00bcb45a0e7a?w=800&q=80',
+      'https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=800&q=80',
+    ],
+    tags: ['knitwear', 'casual'],
+    rating: 4.5,
+    reviewCount: 73,
+  },
+]
+
+export function getProductBySlug(slug: string): Product | undefined {
+  return products.find((p) => p.slug === slug)
+}
+
+export function getProductById(id: string): Product | undefined {
+  return products.find((p) => p.id === id)
+}
+
+export function getFeaturedProducts(): Product[] {
+  return products.filter((p) => p.featured)
+}
+
+export function getNewArrivals(): Product[] {
+  return products.filter((p) => p.newArrival)
+}
